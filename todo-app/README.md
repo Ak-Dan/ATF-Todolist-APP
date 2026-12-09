@@ -10,7 +10,7 @@
 | Lydia Gasenna Mongale | Member | South Africa |
 | Oliver Asumadu | Member | Ghana |
 
-**Live URL:** _add after deploying_ · **Test account:** `judge@example.com` / `JudgePass123!`
+**Live URL:** _https://atf-todolist-app-fntg.vercel.app_ · **Test account:** `judge@example.com` / `JudgePass123!`
 
 ## What was built
 A to-do app with user accounts. Users sign up, log in/out, and manage their own lists and items: create/rename/delete lists (with confirmation), add/edit/tick/delete items, see open counts per list. Extras: All/Open/Done filter, "clear completed", dark mode (follows system), keyboard-friendly with screen-reader labels.
