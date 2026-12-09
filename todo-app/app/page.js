@@ -2,6 +2,7 @@
 import { useCallback, useEffect, useState } from 'react';
 import { useRouter } from 'next/navigation';
 import { supabase } from '../lib/supabase';
+import Mascot from '../components/Mascot';
 
 function InlineEdit({ value, onSave, label, className = '' }) {
   const [editing, setEditing] = useState(false);
@@ -88,7 +89,8 @@ export default function Home() {
   return (
     <div className="shell">
       <header className="top">
-        <h1 className="brand">Tally</h1>
+        <Mascot size={40} />
+        <h1 className="brand">Tasko</h1>
         <span className="muted who">{email}</span>
         <button className="ghost" onClick={logout}>Log out</button>
       </header>

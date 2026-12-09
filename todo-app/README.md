@@ -1,4 +1,4 @@
-# Tally — to-do list web app
+# Tasko — to-do list web app
 
 **Team:** Solutions Builder
 

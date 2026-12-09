@@ -4,6 +4,7 @@ import { useRouter } from 'next/navigation';
 import { supabase } from '../../lib/supabase';
 import Mascot from '../../components/Mascot';
 
+// Shown on the "Use demo account" button; matches the judges' test account in the README.
 const DEMO = { email: 'judge@example.com', password: 'JudgePass123!' };
 
 export default function Login() {
